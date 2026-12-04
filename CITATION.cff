@@ -9,3 +9,4 @@ title: "Post-Quantum RPKI: Re-signing and Validating a Production-Derived Hierar
 version: 1.0.0
 date-released: 2026-12-04
 license: MIT
+repository-code: "https://github.com/daemon-tech/pq-rpki-resign"

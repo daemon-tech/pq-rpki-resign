@@ -2,11 +2,13 @@
 
 Post-quantum re-signing of a reconstructed experimental hierarchy derived from production RPKI data.
 
+**[Read the technical report (PDF)](paper/pq-rpki-resign.pdf)**
+
 ## What this is
 
 This repository contains the code and results of a 2026 measurement study. A production rsync snapshot of the RIPE NCC and APNIC RPKI repositories (176,111 objects, taken 2026-12-04) is re-signed object by object under four signature configurations: ECDSA P-256, Falcon-512, ML-DSA-44 and ML-DSA-65. Each re-signed tree is a reconstructed experimental hierarchy derived from production RPKI data, anchored by experimental trust anchors.
 
-The repository holds the re-signing pipeline, a validation harness, tests, result files, a paper draft and a Zenodo metadata draft. It does not contain the RPKI snapshot or the re-signed trees. The snapshot is identified by a SHA-256 manifest (`repro/dataset-manifest.sha256`).
+The repository holds the re-signing pipeline, a validation harness, tests, result files, the technical report and its editable sources, and a Zenodo metadata template. It does not contain the RPKI snapshot or the re-signed trees. The snapshot is identified by a SHA-256 manifest (`repro/dataset-manifest.sha256`).
 
 The post-quantum algorithm OIDs are experimental and not IANA-assigned. The re-signed objects are not valid in the production RPKI.
 
@@ -18,7 +20,7 @@ The December 2025 study is in [daemon-tech/post-quantum-rpki](https://github.com
 
 Baseline. RSA-2048 is confirmed as the deployed baseline. Exceptions: 3 .cer objects carry an ECDSA P-256 subject public key but are signed with sha256WithRSAEncryption (all BGPsec router certificates). Source: `results/census/census-report.md`.
 
-Semantic equivalence. The reference is rpki-client 9.9 on the unmodified snapshot. All five trees produce the same validated output, with identical sets and identical SHA-256 set hashes, and the same 390 rejected objects ("manifest missing"). Source: `results/validation/compare-all.json`.
+**Semantic equivalence (VRPs and ASPAs only).** The reference is rpki-client 9.9 on the unmodified snapshot. The local harness produced identical VRP and ASPA payloads and canonical SHA-256 hashes for all five trees, matching that reference. It skips the three BGPsec router certificates, so this does not establish router-key output equivalence. The harness also recorded 390 manifest-missing rejections per tree. Source: [payload comparison](results/validation/compare-all.json).
 
 | Tree | VRPs | ASPAs |
 |---|---|---|
