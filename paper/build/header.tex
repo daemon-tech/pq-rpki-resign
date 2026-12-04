@@ -1,0 +1,70 @@
+\usepackage[a4paper,margin=21mm]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{xurl}
+
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\setstretch{1.04}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textit{Technical report}}
+\fancyhead[R]{\small\textit{4 December 2026}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\makeatletter
+\AtBeginDocument{%
+  \@ifpackageloaded{hyperref}{%
+    \hypersetup{
+      pdftitle={Post-Quantum RPKI: Re-signing and Validating a Production-Derived Hierarchy},
+      pdfauthor={Sam Moes},
+      pdfsubject={RPKI post-quantum re-signing measurements},
+      pdfkeywords={RPKI, post-quantum cryptography, Falcon, ML-DSA, BGPsec},
+      pdfcreator={LaTeX},
+      pdfproducer={LaTeX},
+      colorlinks=true,
+      linkcolor=black,
+      citecolor=black,
+      urlcolor=black
+    }%
+  }{}%
+  \pdfinfo{/Author (Sam Moes) /Creator (LaTeX) /Producer (LaTeX)}%
+}
+\makeatother
+
+\newcolumntype{R}{>{\raggedright\arraybackslash}p}
+\urlstyle{same}
+% Break monospaced paths only at slash, underscore, dot, hyphen and asterisk.
+\makeatletter
+\def\src@breaks{\do\/\do\_\do\.\do\-\do*}
+\newcommand{\src}[1]{{\urlstyle{tt}\def\UrlBreaks{\src@breaks}\path{#1}}}
+\newcommand{\code}[1]{\src{#1}}
+\newcommand{\reason}[1]{\src{#1}}
+\makeatother
+
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+
+\newcounter{tabcnt}
+\newcommand{\tabhead}[1]{%
+  \refstepcounter{tabcnt}%
+  {\small\noindent\textbf{Table~\thetabcnt.} #1\par}%
+  \smallskip
+}
+\newcommand{\tabnote}[1]{\par\vspace{2pt}{\footnotesize #1\par}}
+\newenvironment{tabblock}{%
+  \par\medskip\noindent\begin{minipage}{\textwidth}%
+}{%
+  \end{minipage}\par\medskip
+}

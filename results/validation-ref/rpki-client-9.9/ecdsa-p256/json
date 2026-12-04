@@ -1,0 +1,59 @@
+{
+	"metadata": {
+		"buildmachine": "3d74a5c2dc4d",
+		"buildtime": "2026-12-04T03:00:00Z",
+		"elapsedtime": 0,
+		"usertime": 0,
+		"systemtime": 0,
+		"ccr_mfts_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_vrps_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_vaps_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_brks_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"ccr_tas_hash": "5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=",
+		"roas": 0,
+		"failedroas": 0,
+		"invalidroas": 0,
+		"aspas": 0,
+		"failedaspas": 0,
+		"invalidaspas": 0,
+		"bgpsec_pubkeys": 0,
+		"certificates": 2,
+		"invalidcertificates": 2,
+		"nonfunctionalcas": 0,
+		"deferredcas": 0,
+		"taks": 0,
+		"tals": 2,
+		"invalidtals": 0,
+		"talfiles": [
+			"/r/results-2026/validation-ref/tals/ripe-ecdsa-p256.tal",
+			"/r/results-2026/validation-ref/tals/apnic-ecdsa-p256.tal"
+		],
+		"manifests": 0,
+		"failedmanifests": 0,
+		"crls": 0,
+		"repositories": 2,
+		"vrps": 0,
+		"uniquevrps": 0,
+		"vsps": 0,
+		"uniquevsps": 0,
+		"vaps": 0,
+		"uniquevaps": 0,
+		"cachedir_new_files": 0,
+		"cachedir_del_files": 0,
+		"cachedir_del_dirs": 5,
+		"cachedir_superfluous_files": 0,
+		"cachedir_del_superfluous_files": 2
+	},
+	"roas": [
+
+	],
+	"bgpsec_keys": [
+
+	],
+	"nonfunc_cas": [
+
+	],
+	"aspas": [
+
+	]
+}

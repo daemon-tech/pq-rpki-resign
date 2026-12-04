@@ -1,0 +1,987 @@
+{
+ "plain": {
+  "RSA-2048 (original)": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 135742178
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 22192875
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 74077006
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 5603851
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 49421235
+    }
+   },
+   "total_bytes": 287037145,
+   "ratio_vs_rsa": 1.0,
+   "ratio_vs_ecdsa": 1.4104111410498335
+  },
+  "ECDSA P-256": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 93690079
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 15601878
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 54080531
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 3791912
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 36348701
+    }
+   },
+   "total_bytes": 203513101,
+   "ratio_vs_rsa": 0.7090131174486145,
+   "ratio_vs_ecdsa": 1.0
+  },
+  "Falcon-512": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 236715972
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 35462980
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 122090902
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 9954666
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 82799914
+    }
+   },
+   "total_bytes": 487024434,
+   "ratio_vs_rsa": 1.696729648004268,
+   "ratio_vs_ecdsa": 2.393086398894782
+  },
+  "ML-DSA-44": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 521236898
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 96035047
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 257385762
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 22214075
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 155261522
+    }
+   },
+   "total_bytes": 1052133304,
+   "ratio_vs_rsa": 3.6654952933008027,
+   "ratio_vs_ecdsa": 5.1698553991371785
+  },
+  "ML-DSA-65": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 694752581
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 126370394
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 339895176
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 29690531
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 205738399
+    }
+   },
+   "total_bytes": 1396447081,
+   "ratio_vs_rsa": 4.865039613601229,
+   "ratio_vs_ecdsa": 6.86170607267195
+  },
+  "RSA-2048 + ML-DSA-44 (composite)": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 577353218
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 104770535
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 284069948
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 24632019
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 172625745
+    }
+   },
+   "total_bytes": 1163451465,
+   "ratio_vs_rsa": 4.0533132567215295,
+   "ratio_vs_ecdsa": 5.716838175445029
+  },
+  "ECDSA P-256 + Falcon-512 (composite)": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 251569553
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 37885678
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 129153966
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 10594683
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 87289687
+    }
+   },
+   "total_bytes": 516493567,
+   "ratio_vs_rsa": 1.7993962662915979,
+   "ratio_vs_ecdsa": 2.5378885411411427
+  },
+  "Falcon-512 + ML-DSA-44 (composite)": {
+   "per_type": {
+    ".roa": {
+     "files": 71760,
+     "bytes": 679618692
+    },
+    ".crl": {
+     "files": 34123,
+     "bytes": 118387092
+    },
+    ".mft": {
+     "files": 34123,
+     "bytes": 332698058
+    },
+    ".asa": {
+     "files": 3092,
+     "bytes": 29038490
+    },
+    ".cer": {
+     "files": 33013,
+     "bytes": 206499625
+    }
+   },
+   "total_bytes": 1366241957,
+   "ratio_vs_rsa": 4.759808898600911,
+   "ratio_vs_ecdsa": 6.713287499854862
+  }
+ },
+ "eth_config": {
+  "RSA-2048 root, RSA-2048 (original)": {
+   "plain_bytes": 287037145,
+   "batch64_bytes": 220953703,
+   "plain_vs_rsa_plain": 1.0,
+   "batch64_vs_rsa_plain": 0.7697739015624615,
+   "batches": 34004,
+   "root_signature_bytes": 256,
+   "batch64_per_type": {
+    ".roa": 87334242,
+    ".crl": 22192875,
+    ".mft": 58582484,
+    ".asa": 3422867,
+    ".cer": 49421235
+   }
+  },
+  "SLH-DSA-128s root, ECDSA P-256": {
+   "plain_bytes": 203567565,
+   "batch64_bytes": 193839600,
+   "plain_vs_rsa_plain": 0.7092028629256328,
+   "batch64_vs_rsa_plain": 0.6753119008342979,
+   "batches": 34004,
+   "root_signature_bytes": 71,
+   "batch64_per_type": {
+    ".roa": 86544882,
+    ".crl": 15617449,
+    ".mft": 51916391,
+    ".asa": 3388855,
+    ".cer": 36372023
+   }
+  },
+  "SLH-DSA-128s root, Falcon-512": {
+   "plain_bytes": 487073974,
+   "batch64_bytes": 279243675,
+   "plain_vs_rsa_plain": 1.6969022389070934,
+   "batch64_vs_rsa_plain": 0.9728485663414748,
+   "batches": 34004,
+   "root_signature_bytes": 655,
+   "batch64_per_type": {
+    ".roa": 86042562,
+    ".crl": 35477382,
+    ".mft": 71535866,
+    ".asa": 3367211,
+    ".cer": 82820654
+   }
+  },
+  "SLH-DSA-128s root, ML-DSA-44": {
+   "plain_bytes": 1052170076,
+   "batch64_bytes": 474464668,
+   "plain_vs_rsa_plain": 3.665623402155843,
+   "batch64_vs_rsa_plain": 1.6529730603333586,
+   "batches": 34004,
+   "root_signature_bytes": 2420,
+   "batch64_per_type": {
+    ".roa": 87477762,
+    ".crl": 96045919,
+    ".mft": 132235386,
+    ".asa": 3429051,
+    ".cer": 155276550
+   }
+  },
+  "SLH-DSA-128s root, ML-DSA-65": {
+   "plain_bytes": 1396476990,
+   "batch64_bytes": 585501366,
+   "plain_vs_rsa_plain": 4.865143812658811,
+   "batch64_vs_rsa_plain": 2.039810443348717,
+   "batches": 34004,
+   "root_signature_bytes": 3309,
+   "batch64_per_type": {
+    ".roa": 87477765,
+    ".crl": 126379488,
+    ".mft": 162464942,
+    ".asa": 3429051,
+    ".cer": 205750120
+   }
+  },
+  "SLH-DSA-128s root, RSA-2048 + ML-DSA-44 (composite)": {
+   "plain_bytes": 1163486175,
+   "batch64_bytes": 509267853,
+   "plain_vs_rsa_plain": 4.0534341818373365,
+   "batch64_vs_rsa_plain": 1.7742228205342552,
+   "batches": 34004,
+   "root_signature_bytes": 2676,
+   "batch64_per_type": {
+    ".roa": 87477762,
+    ".crl": 104780895,
+    ".mft": 140940410,
+    ".asa": 3429051,
+    ".cer": 172639735
+   }
+  },
+  "SLH-DSA-128s root, ECDSA P-256 + Falcon-512 (composite)": {
+   "plain_bytes": 516542547,
+   "batch64_bytes": 288570011,
+   "plain_vs_rsa_plain": 1.7995669062274153,
+   "batch64_vs_rsa_plain": 1.005340305346195,
+   "batches": 34004,
+   "root_signature_bytes": 726,
+   "batch64_per_type": {
+    ".roa": 86042562,
+    ".crl": 37899939,
+    ".mft": 73950150,
+    ".asa": 3367211,
+    ".cer": 87310149
+   }
+  },
+  "SLH-DSA-128s root, Falcon-512 + ML-DSA-44 (composite)": {
+   "plain_bytes": 1366273245,
+   "batch64_bytes": 570323266,
+   "plain_vs_rsa_plain": 4.759917901914751,
+   "batch64_vs_rsa_plain": 1.9869319213023806,
+   "batches": 34004,
+   "root_signature_bytes": 3075,
+   "batch64_per_type": {
+    ".roa": 87477762,
+    ".crl": 118396654,
+    ".mft": 154508006,
+    ".asa": 3429051,
+    ".cer": 206511793
+   }
+  }
+ },
+ "sweep": {
+  "RSA-2048 (original)": {
+   "8": {
+    "bytes": 219391975,
+    "ratio_vs_rsa_plain": 0.764333044770216,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.0,
+     ".crl": 1.0,
+     ".mft": 0.8031109140669103,
+     ".roa": 0.6253964335241475,
+     ".asa": 0.6055012883104851
+    }
+   },
+   "16": {
+    "bytes": 219824455,
+    "ratio_vs_rsa_plain": 0.76583974871963,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.0,
+     ".crl": 1.0,
+     ".mft": 0.7952203143847364,
+     ".roa": 0.632758861435095,
+     ".asa": 0.6086419856630735
+    }
+   },
+   "32": {
+    "bytes": 220408967,
+    "ratio_vs_rsa_plain": 0.7678761123407913,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.0,
+     ".crl": 1.0,
+     ".mft": 0.7920599274760106,
+     ".roa": 0.638727588413971,
+     ".asa": 0.610143810033493
+    }
+   },
+   "64": {
+    "bytes": 220953703,
+    "ratio_vs_rsa_plain": 0.7697739015624615,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.0,
+     ".crl": 1.0,
+     ".mft": 0.7908322320694224,
+     ".roa": 0.6433832378908787,
+     ".asa": 0.610806211656948
+    }
+   },
+   "128": {
+    "bytes": 221406407,
+    "ratio_vs_rsa_plain": 0.7713510632918259,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.0,
+     ".crl": 1.0,
+     ".mft": 0.7903609387236844,
+     ".roa": 0.6469469349460416,
+     ".asa": 0.6114971650745175
+    }
+   },
+   "whole-ca": {
+    "bytes": 222208423,
+    "ratio_vs_rsa_plain": 0.774145182498941,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.0,
+     ".crl": 1.0,
+     ".mft": 0.7901268039909712,
+     ".roa": 0.6528722855765582,
+     ".asa": 0.6141810337212749
+    }
+   }
+  },
+  "ECDSA P-256": {
+   "8": {
+    "bytes": 191613124,
+    "ratio_vs_rsa_plain": 0.6675551486550635,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 0.7354875085578092,
+     ".crl": 0.7030129264459878,
+     ".mft": 0.7046735123177089,
+     ".roa": 0.6195812918222072,
+     ".asa": 0.599431890676608
+    }
+   },
+   "16": {
+    "bytes": 192447609,
+    "ratio_vs_rsa_plain": 0.6704623856260833,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 0.7354875085578092,
+     ".crl": 0.7030129264459878,
+     ".mft": 0.7022097653352782,
+     ".roa": 0.6269437197331548,
+     ".asa": 0.6025725880291963
+    }
+   },
+   "32": {
+    "bytes": 193192886,
+    "ratio_vs_rsa_plain": 0.6730588335527097,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 0.7354875085578092,
+     ".crl": 0.7030129264459878,
+     ".mft": 0.7012196200262197,
+     ".roa": 0.6329124467120308,
+     ".asa": 0.6040744123996159
+    }
+   },
+   "64": {
+    "bytes": 193800707,
+    "ratio_vs_rsa_plain": 0.6751764026917143,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 0.7354875085578092,
+     ".crl": 0.7030129264459878,
+     ".mft": 0.7008435384119062,
+     ".roa": 0.6375680961889384,
+     ".asa": 0.6047368140230709
+    }
+   },
+   "128": {
+    "bytes": 194278016,
+    "ratio_vs_rsa_plain": 0.6768392850339979,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 0.7354875085578092,
+     ".crl": 0.7030129264459878,
+     ".mft": 0.7007043994191666,
+     ".roa": 0.6411317932441013,
+     ".asa": 0.6054277674406404
+    }
+   },
+   "whole-ca": {
+    "bytes": 195092242,
+    "ratio_vs_rsa_plain": 0.6796759422896295,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 0.7354875085578092,
+     ".crl": 0.7030129264459878,
+     ".mft": 0.7006350931623775,
+     ".roa": 0.647057143874618,
+     ".asa": 0.6081116360873977
+    }
+   }
+  },
+  "Falcon-512": {
+   "8": {
+    "bytes": 278996622,
+    "ratio_vs_rsa_plain": 0.9719878658910156,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.6753914385182807,
+     ".crl": 1.597944385303842,
+     ".mft": 0.996196458047994,
+     ".roa": 0.6158807471027907,
+     ".asa": 0.5955695467277771
+    }
+   },
+   "16": {
+    "bytes": 278562075,
+    "ratio_vs_rsa_plain": 0.97047396078302,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.6753914385182807,
+     ".crl": 1.597944385303842,
+     ".mft": 0.9766014571377251,
+     ".roa": 0.6232431750137382,
+     ".asa": 0.5987102440803654
+    }
+   },
+   "32": {
+    "bytes": 278799856,
+    "ratio_vs_rsa_plain": 0.971302358794016,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.6753914385182807,
+     ".crl": 1.597944385303842,
+     ".mft": 0.9687603869951223,
+     ".roa": 0.6292119019926142,
+     ".asa": 0.600212068450785
+    }
+   },
+   "64": {
+    "bytes": 279208533,
+    "ratio_vs_rsa_plain": 0.9727261361939759,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.6753914385182807,
+     ".crl": 1.597944385303842,
+     ".mft": 0.965695967787899,
+     ".roa": 0.6338675514695219,
+     ".asa": 0.60087447007424
+    }
+   },
+   "128": {
+    "bytes": 279608170,
+    "ratio_vs_rsa_plain": 0.9741184194122332,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.6753914385182807,
+     ".crl": 1.597944385303842,
+     ".mft": 0.9645082982970451,
+     ".roa": 0.6374312485246848,
+     ".asa": 0.6015654234918095
+    }
+   },
+   "whole-ca": {
+    "bytes": 280383852,
+    "ratio_vs_rsa_plain": 0.9768207943957915,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.6753914385182807,
+     ".crl": 1.597944385303842,
+     ".mft": 0.9639186686351767,
+     ".roa": 0.6433565991552014,
+     ".asa": 0.6042492921385668
+    }
+   }
+  },
+  "ML-DSA-44": {
+   "8": {
+    "bytes": 480197852,
+    "ratio_vs_rsa_plain": 1.6729467261110056,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.141595348639102,
+     ".crl": 4.327291844792529,
+     ".mft": 1.8962127870016776,
+     ".roa": 0.6264537320154094,
+     ".asa": 0.6066048151530081
+    }
+   },
+   "16": {
+    "bytes": 475927960,
+    "ratio_vs_rsa_plain": 1.6580709789320125,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.141595348639102,
+     ".crl": 4.327291844792529,
+     ".mft": 1.824842677901966,
+     ".roa": 0.6338161599263569,
+     ".asa": 0.6097455125055966
+    }
+   },
+   "32": {
+    "bytes": 474631956,
+    "ratio_vs_rsa_plain": 1.6535558699205986,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.141595348639102,
+     ".crl": 4.327291844792529,
+     ".mft": 1.7962963297949703,
+     ".roa": 0.6397848869052329,
+     ".asa": 0.6112473368760162
+    }
+   },
+   "64": {
+    "bytes": 474438768,
+    "ratio_vs_rsa_plain": 1.6528828281092331,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.141595348639102,
+     ".crl": 4.327291844792529,
+     ".mft": 1.7851070546776688,
+     ".roa": 0.6444405363821406,
+     ".asa": 0.6119097384994712
+    }
+   },
+   "128": {
+    "bytes": 474603660,
+    "ratio_vs_rsa_plain": 1.653457290344774,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.141595348639102,
+     ".crl": 4.327291844792529,
+     ".mft": 1.7807504531163152,
+     ".roa": 0.6480042334373035,
+     ".asa": 0.6126006919170406
+    }
+   },
+   "whole-ca": {
+    "bytes": 475262852,
+    "ratio_vs_rsa_plain": 1.6557538293519467,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.141595348639102,
+     ".crl": 4.327291844792529,
+     ".mft": 1.7785882706976575,
+     ".roa": 0.6539295840678201,
+     ".asa": 0.615284560563798
+    }
+   }
+  },
+  "ML-DSA-65": {
+   "8": {
+    "bytes": 594247122,
+    "ratio_vs_rsa_plain": 2.070279517307769,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.162955438082435,
+     ".crl": 5.694187616521068,
+     ".mft": 2.344895108206722,
+     ".roa": 0.6264537541161304,
+     ".asa": 0.6066048151530081
+    }
+   },
+   "16": {
+    "bytes": 588045433,
+    "ratio_vs_rsa_plain": 2.0486736411763014,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.162955438082435,
+     ".crl": 5.694187616521068,
+     ".mft": 2.247446771809325,
+     ".roa": 0.6338161820270778,
+     ".asa": 0.6097455125055966
+    }
+   },
+   "32": {
+    "bytes": 585976888,
+    "ratio_vs_rsa_plain": 2.041467100015923,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.162955438082435,
+     ".crl": 5.694187616521068,
+     ".mft": 2.208471532988253,
+     ".roa": 0.639784909005954,
+     ".asa": 0.6112473368760162
+    }
+   },
+   "64": {
+    "bytes": 585480551,
+    "ratio_vs_rsa_plain": 2.0397379266017994,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.162955438082435,
+     ".crl": 5.694187616521068,
+     ".mft": 2.1931899083502375,
+     ".roa": 0.6444405584828615,
+     ".asa": 0.6119097384994712
+    }
+   },
+   "128": {
+    "bytes": 585527206,
+    "ratio_vs_rsa_plain": 2.0399004665406633,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.162955438082435,
+     ".crl": 5.694187616521068,
+     ".mft": 2.187237170465556,
+     ".roa": 0.6480042555380244,
+     ".asa": 0.6126006919170406
+    }
+   },
+   "whole-ca": {
+    "bytes": 586127724,
+    "ratio_vs_rsa_plain": 2.04199259297956,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.162955438082435,
+     ".crl": 5.694187616521068,
+     ".mft": 2.184282920397728,
+     ".roa": 0.6539296061685411,
+     ".asa": 0.615284560563798
+    }
+   }
+  },
+  "RSA-2048 + ML-DSA-44 (composite)": {
+   "8": {
+    "bytes": 515868635,
+    "ratio_vs_rsa_plain": 1.7972190846588862,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.4929468071771175,
+     ".crl": 4.720908624952829,
+     ".mft": 2.0254171449639853,
+     ".roa": 0.6264537320154094,
+     ".asa": 0.6066048151530081
+    }
+   },
+   "16": {
+    "bytes": 511042455,
+    "ratio_vs_rsa_plain": 1.780405302595941,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.4929468071771175,
+     ".crl": 4.720908624952829,
+     ".mft": 1.9465374451013855,
+     ".roa": 0.6338161599263569,
+     ".asa": 0.6097455125055966
+    }
+   },
+   "32": {
+    "bytes": 509523987,
+    "ratio_vs_rsa_plain": 1.7751151580050728,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.4929468071771175,
+     ".crl": 4.720908624952829,
+     ".mft": 1.9149879518618773,
+     ".roa": 0.6397848869052329,
+     ".asa": 0.6112473368760162
+    }
+   },
+   "64": {
+    "bytes": 509243503,
+    "ratio_vs_rsa_plain": 1.7741379883080985,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.4929468071771175,
+     ".crl": 4.720908624952829,
+     ".mft": 1.9026202273887798,
+     ".roa": 0.6444405363821406,
+     ".asa": 0.6119097384994712
+    }
+   },
+   "128": {
+    "bytes": 509374347,
+    "ratio_vs_rsa_plain": 1.7745938317495458,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.4929468071771175,
+     ".crl": 4.720908624952829,
+     ".mft": 1.8978039960200335,
+     ".roa": 0.6480042334373035,
+     ".asa": 0.6126006919170406
+    }
+   },
+   "whole-ca": {
+    "bytes": 510016643,
+    "ratio_vs_rsa_plain": 1.7768315072949878,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 3.4929468071771175,
+     ".crl": 4.720908624952829,
+     ".mft": 1.8954137266292863,
+     ".roa": 0.6539295840678201,
+     ".asa": 0.615284560563798
+    }
+   }
+  },
+  "ECDSA P-256 + Falcon-512 (composite)": {
+   "8": {
+    "bytes": 288563570,
+    "ratio_vs_rsa_plain": 1.0053178657417319,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.7662384802807942,
+     ".crl": 1.70710996209369,
+     ".mft": 1.0320304792016026,
+     ".roa": 0.6158807471027907,
+     ".asa": 0.5955695467277771
+    }
+   },
+   "16": {
+    "bytes": 287974740,
+    "ratio_vs_rsa_plain": 1.00326645877139,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.7662384802807942,
+     ".crl": 1.70710996209369,
+     ".mft": 1.010352740228189,
+     ".roa": 0.6232431750137382,
+     ".asa": 0.5987102440803654
+    }
+   },
+   "32": {
+    "bytes": 288150822,
+    "ratio_vs_rsa_plain": 1.003879905508397,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.7662384802807942,
+     ".crl": 1.70710996209369,
+     ".mft": 1.0016787665527411,
+     ".roa": 0.6292119019926142,
+     ".asa": 0.600212068450785
+    }
+   },
+   "64": {
+    "bytes": 288535288,
+    "ratio_vs_rsa_plain": 1.0052193349400824,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.7662384802807942,
+     ".crl": 1.70710996209369,
+     ".mft": 0.9982875117819962,
+     ".roa": 0.6338675514695219,
+     ".asa": 0.60087447007424
+    }
+   },
+   "128": {
+    "bytes": 288925482,
+    "ratio_vs_rsa_plain": 1.0065787199771654,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.7662384802807942,
+     ".crl": 1.70710996209369,
+     ".mft": 0.9969723668367483,
+     ".roa": 0.6374312485246848,
+     ".asa": 0.6015654234918095
+    }
+   },
+   "whole-ca": {
+    "bytes": 289696478,
+    "ratio_vs_rsa_plain": 1.0092647695475092,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 1.7662384802807942,
+     ".crl": 1.70710996209369,
+     ".mft": 0.9963194786787144,
+     ".roa": 0.6433565991552014,
+     ".asa": 0.6042492921385668
+    }
+   }
+  },
+  "Falcon-512 + ML-DSA-44 (composite)": {
+   "8": {
+    "bytes": 578276485,
+    "ratio_vs_rsa_plain": 2.014639899654799,
+    "batches": 37387,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.178358250254167,
+     ".crl": 5.334463966475727,
+     ".mft": 2.2267942497568005,
+     ".roa": 0.6264537320154094,
+     ".asa": 0.6066048151530081
+    }
+   },
+   "16": {
+    "bytes": 572583278,
+    "ratio_vs_rsa_plain": 1.9948055085344443,
+    "batches": 35214,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.178358250254167,
+     ".crl": 5.334463966475727,
+     ".mft": 2.136210148666106,
+     ".roa": 0.6338161599263569,
+     ".asa": 0.6097455125055966
+    }
+   },
+   "32": {
+    "bytes": 570718079,
+    "ratio_vs_rsa_plain": 1.9883073983334107,
+    "batches": 34345,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.178358250254167,
+     ".crl": 5.334463966475727,
+     ".mft": 2.099979972192721,
+     ".roa": 0.6397848869052329,
+     ".asa": 0.6112473368760162
+    }
+   },
+   "64": {
+    "bytes": 570301536,
+    "ratio_vs_rsa_plain": 1.9868562168147261,
+    "batches": 34004,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.178358250254167,
+     ".crl": 5.334463966475727,
+     ".mft": 2.0857755239189877,
+     ".roa": 0.6444405363821406,
+     ".asa": 0.6119097384994712
+    }
+   },
+   "128": {
+    "bytes": 570379313,
+    "ratio_vs_rsa_plain": 1.9871271817450664,
+    "batches": 33871,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.178358250254167,
+     ".crl": 5.334463966475727,
+     ".mft": 2.0802429164051257,
+     ".roa": 0.6480042334373035,
+     ".asa": 0.6126006919170406
+    }
+   },
+   "whole-ca": {
+    "bytes": 570995275,
+    "ratio_vs_rsa_plain": 1.9892731130669516,
+    "batches": 33805,
+    "per_type_ratio_vs_rsa_plain_type": {
+     ".cer": 4.178358250254167,
+     ".crl": 5.334463966475727,
+     ".mft": 2.0774971520852232,
+     ".roa": 0.6539295840678201,
+     ".asa": 0.615284560563798
+    }
+   }
+  }
+ },
+ "notes": "Size tables, hybrid (composite) sizes, Merkle batching (ETH HotNets'26 config + sweep), crypto cost.\n\nInputs: components JSONL per tree (components.py), benchmark JSON (bench_ops_all.py).\nAll sizes are computed per object from MEASURED component lengths of the re-signed trees.\nModels (not serialized objects):\n  hybrid(A,B): object of PQ tree A plus the traditional/second components of tree B for the same path\n               (composite = concatenation of component signatures and keys, as in\n               draft-ietf-lamps-pq-composite-sigs; ASN.1 length-octet growth of <=2 bytes/field ignored).\n  SLH-DSA-128s root (ETH config): every signature made by a trust-anchor key is 7856 bytes and the TA\n               subject key is 32 bytes.\n  Merkle batching: per publication point (directory), ROAs/manifests/ASPAs sorted by name, batches of B\n               (or whole PP). Each batched object drops its CMS signature, EE-cert signature and EE public\n               key and gains ceil(log2(batch))*32 proof bytes; each batch adds a 32-byte root and one\n               CA signature (mean measured CA-signature length of that tree).\n",
+ "verify_cost": {
+  "RSA-2048 (original)": {
+   "signatures": 285086,
+   "plain_seconds": 5.5021598,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 1.9520020000000002
+  },
+  "ECDSA P-256": {
+   "signatures": 285086,
+   "plain_seconds": 15.537187000000001,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 5.51213
+  },
+  "Falcon-512": {
+   "signatures": 285086,
+   "plain_seconds": 11.3749314,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 4.035486
+  },
+  "ML-DSA-44": {
+   "signatures": 285086,
+   "plain_seconds": 6.927589800000001,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 2.4577020000000003
+  },
+  "ML-DSA-65": {
+   "signatures": 285086,
+   "plain_seconds": 10.576690600000001,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 3.752294
+  },
+  "RSA-2048 + ML-DSA-44 (composite)": {
+   "signatures": 285086,
+   "plain_seconds": 12.429749600000001,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 4.4097040000000005
+  },
+  "ECDSA P-256 + Falcon-512 (composite)": {
+   "signatures": 285086,
+   "plain_seconds": 26.9121184,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 9.547616
+  },
+  "Falcon-512 + ML-DSA-44 (composite)": {
+   "signatures": 285086,
+   "plain_seconds": 18.3025212,
+   "batch64_signatures": 101140,
+   "batch64_seconds": 6.493188
+  }
+ }
+}

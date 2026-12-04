@@ -1,0 +1,20 @@
+{
+ "algorithm": "falcon512",
+ "identities": {
+  "ca_keys": 33010,
+  "shared_dirs": 195,
+  "keys_in_shared_dirs": 422,
+  "external_pp_keys": 390
+ },
+ "stats": {
+  "cer_subject": 812,
+  "written_verified": 1516,
+  "roa": 266,
+  "crl": 422,
+  "asa": 16
+ },
+ "touched_dirs": 201,
+ "manifests_to_regen": 428,
+ "problems": [],
+ "problem_count": 0
+}

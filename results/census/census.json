@@ -1,0 +1,224 @@
+{
+  "snapshot_time": "rsync completed 2026-12-04 02:18 (Europe/Berlin); RIPE repo + APNIC repository + APNIC member_repository",
+  "newest_file_mtime_utc": "2026-12-04T00:55:08Z",
+  "objects": {
+    "count": 176111,
+    "total_bytes": 287037145
+  },
+  "by_extension": {
+    ".cer": {
+      "count": 33013,
+      "total_bytes": 49421235
+    },
+    ".crl": {
+      "count": 34123,
+      "total_bytes": 22192875
+    },
+    ".mft": {
+      "count": 34123,
+      "total_bytes": 74077006
+    },
+    ".roa": {
+      "count": 71760,
+      "total_bytes": 135742178
+    },
+    ".asa": {
+      "count": 3092,
+      "total_bytes": 5603851
+    }
+  },
+  "by_source": {
+    "apnic": {
+      "count": 9538,
+      "total_bytes": 16034357
+    },
+    "apnic-member": {
+      "count": 41698,
+      "total_bytes": 68558831
+    },
+    "ripe": {
+      "count": 124875,
+      "total_bytes": 202443957
+    }
+  },
+  "by_extension_source": {
+    ".cer": {
+      "apnic": {
+        "count": 9524,
+        "total_bytes": 15317923
+      },
+      "ripe": {
+        "count": 23489,
+        "total_bytes": 34103312
+      }
+    },
+    ".crl": {
+      "apnic": {
+        "count": 7,
+        "total_bytes": 36177
+      },
+      "apnic-member": {
+        "count": 10923,
+        "total_bytes": 6654507
+      },
+      "ripe": {
+        "count": 23193,
+        "total_bytes": 15502191
+      }
+    },
+    ".mft": {
+      "apnic": {
+        "count": 7,
+        "total_bytes": 680257
+      },
+      "apnic-member": {
+        "count": 10923,
+        "total_bytes": 23166835
+      },
+      "ripe": {
+        "count": 23193,
+        "total_bytes": 50229914
+      }
+    },
+    ".roa": {
+      "apnic-member": {
+        "count": 19088,
+        "total_bytes": 37320823
+      },
+      "ripe": {
+        "count": 52672,
+        "total_bytes": 98421355
+      }
+    },
+    ".asa": {
+      "apnic-member": {
+        "count": 764,
+        "total_bytes": 1416666
+      },
+      "ripe": {
+        "count": 2328,
+        "total_bytes": 4187185
+      }
+    }
+  },
+  "certificates": {
+    "signature_spki_key_histogram": [
+      {
+        "sig_alg_oid": "1.2.840.113549.1.1.11",
+        "sig_alg": "sha256WithRSAEncryption",
+        "spki_alg_oid": "1.2.840.10045.2.1",
+        "spki_alg": "id-ecPublicKey",
+        "key_bits": 256,
+        "curve": "P-256",
+        "count": 3
+      },
+      {
+        "sig_alg_oid": "1.2.840.113549.1.1.11",
+        "sig_alg": "sha256WithRSAEncryption",
+        "spki_alg_oid": "1.2.840.113549.1.1.1",
+        "spki_alg": "rsaEncryption",
+        "key_bits": 2048,
+        "curve": null,
+        "count": 33010
+      }
+    ]
+  },
+  "crls": {
+    "signature_algorithm_histogram": [
+      {
+        "sig_alg_oid": "1.2.840.113549.1.1.11",
+        "sig_alg": "sha256WithRSAEncryption",
+        "count": 34123
+      }
+    ]
+  },
+  "cms": {
+    "signer_signature_algorithm_histogram": [
+      {
+        "sig_alg_oid": "1.2.840.113549.1.1.1",
+        "sig_alg": "1.2.840.113549.1.1.1",
+        "count": 30782
+      },
+      {
+        "sig_alg_oid": "1.2.840.113549.1.1.11",
+        "sig_alg": "sha256WithRSAEncryption",
+        "count": 78193
+      }
+    ],
+    "signer_digest_algorithm_histogram": [
+      {
+        "digest_alg_oid": "2.16.840.1.101.3.4.2.1",
+        "count": 108975
+      }
+    ],
+    "econtent_kind_histogram": [
+      {
+        "econtent_kind": "aspa",
+        "count": 3092
+      },
+      {
+        "econtent_kind": "manifest",
+        "count": 34123
+      },
+      {
+        "econtent_kind": "roa",
+        "count": 71760
+      }
+    ],
+    "embedded_ee_certificate_histogram": [
+      {
+        "sig_alg_oid": "1.2.840.113549.1.1.11",
+        "sig_alg": "sha256WithRSAEncryption",
+        "spki_alg_oid": "1.2.840.113549.1.1.1",
+        "spki_alg": "rsaEncryption",
+        "key_bits": 2048,
+        "curve": null,
+        "count": 108975
+      }
+    ]
+  },
+  "parse_errors": {
+    "count": 0,
+    "examples": []
+  },
+  "verdict": {
+    "baseline_algorithm": {
+      "signature_algorithm_oid": "1.2.840.113549.1.1.11",
+      "public_key_algorithm_oid": "1.2.840.113549.1.1.1",
+      "key_bits": 2048,
+      "count": 33010,
+      "certificate_count": 33013,
+      "share": 0.9999091267076606,
+      "rsa_2048_confirmed_as_deployed_baseline": true,
+      "non_rsa_spki_exceptions": [
+        {
+          "path": "ripe/DEFAULT/18/0ea2fc-ad5c-4f2d-813f-0cee2c4ca062/1/U7MsWuoesSCyjxNNrLIARIHOD7E-hqQU9YRU78t0_oxvZ8ha0_6qAKY-bgpsec-00033d08-00033d08.cer",
+          "sig_alg": "sha256WithRSAEncryption",
+          "spki_alg": "id-ecPublicKey",
+          "curve": "P-256",
+          "bgpsec_router_certificate": true
+        },
+        {
+          "path": "ripe/DEFAULT/1c/493283-e6cd-41bb-b5bc-78f60522d035/1/ZElsSn06I8ONKqy0awbLYXVHsR8-ixX35SBIanaumnihdls-egANKhs-bgpsec-00003cca-00000002.cer",
+          "sig_alg": "sha256WithRSAEncryption",
+          "spki_alg": "id-ecPublicKey",
+          "curve": "P-256",
+          "bgpsec_router_certificate": true
+        },
+        {
+          "path": "ripe/DEFAULT/1c/493283-e6cd-41bb-b5bc-78f60522d035/1/ZElsSn06I8ONKqy0awbLYXVHsR8-YqenvL4mDiSsMGfyJn6OnjLOd5o-bgpsec-00003cca-00000001.cer",
+          "sig_alg": "sha256WithRSAEncryption",
+          "spki_alg": "id-ecPublicKey",
+          "curve": "P-256",
+          "bgpsec_router_certificate": true
+        }
+      ],
+      "exceptions_all_bgpsec_router_certificates": true
+    },
+    "ecdsa_with_sha256": {
+      "oid": "1.2.840.10045.4.3.2",
+      "count": 0,
+      "exists": false
+    }
+  }
+}

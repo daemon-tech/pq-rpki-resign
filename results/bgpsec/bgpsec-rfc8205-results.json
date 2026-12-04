@@ -1,0 +1,127 @@
+{
+ "rib": "data/rib.20261203.0000.bz2",
+ "sample_size": 10000,
+ "eligible_paths": 18673121,
+ "collector_as": 6447,
+ "sample_seed": 20261203,
+ "algorithms": {
+  "ecdsa-p256": {
+   "paths": 10000,
+   "verify_failures": 0,
+   "negative_tests": 200,
+   "negative_tests_rejected": 200,
+   "distinct_as_keys": 6215,
+   "signature_bytes": {
+    "min": 69,
+    "mean": 71.0,
+    "max": 72
+   },
+   "sign_us_per_hop_median": 29.5,
+   "verify_us_per_hop_median": 64.5,
+   "update_bytes": {
+    "median": 466.0,
+    "p95": 663,
+    "max": 1514
+   },
+   "share_over_4096": 0.0,
+   "share_over_65535": 0.0,
+   "mean_signed_hops": 3.934
+  },
+  "falcon512": {
+   "paths": 10000,
+   "verify_failures": 0,
+   "negative_tests": 200,
+   "negative_tests_rejected": 200,
+   "distinct_as_keys": 6215,
+   "signature_bytes": {
+    "min": 647,
+    "mean": 655.05,
+    "max": 664
+   },
+   "sign_us_per_hop_median": 205.2,
+   "verify_us_per_hop_median": 47.6,
+   "update_bytes": {
+    "median": 2802.0,
+    "p95": 4163,
+    "max": 6892
+   },
+   "share_over_4096": 0.0655,
+   "share_over_65535": 0.0,
+   "mean_signed_hops": 3.934
+  },
+  "mldsa44": {
+   "paths": 10000,
+   "verify_failures": 0,
+   "negative_tests": 200,
+   "negative_tests_rejected": 200,
+   "distinct_as_keys": 6215,
+   "signature_bytes": {
+    "min": 2420,
+    "mean": 2420.0,
+    "max": 2420
+   },
+   "sign_us_per_hop_median": 78.3,
+   "verify_us_per_hop_median": 35.7,
+   "update_bytes": {
+    "median": 9859.0,
+    "p95": 14755,
+    "max": 24547
+   },
+   "share_over_4096": 0.9999,
+   "share_over_65535": 0.0,
+   "mean_signed_hops": 3.934
+  },
+  "mldsa65": {
+   "paths": 10000,
+   "verify_failures": 0,
+   "negative_tests": 200,
+   "negative_tests_rejected": 200,
+   "distinct_as_keys": 6215,
+   "signature_bytes": {
+    "min": 3309,
+    "mean": 3309.0,
+    "max": 3309
+   },
+   "sign_us_per_hop_median": 113.9,
+   "verify_us_per_hop_median": 51.4,
+   "update_bytes": {
+    "median": 13415.0,
+    "p95": 20089,
+    "max": 33437
+   },
+   "share_over_4096": 0.9999,
+   "share_over_65535": 0.0,
+   "mean_signed_hops": 3.934
+  }
+ },
+ "full_rib_model": {
+  "ecdsa-p256": {
+   "paths": 18676174,
+   "share_over_4096": 3.480370230005353e-06,
+   "share_over_65535": 0.0,
+   "hops_at_which_typical_update_exceeds_4096": 41,
+   "mean_signature_bytes_used": 71.0
+  },
+  "falcon512": {
+   "paths": 18676174,
+   "share_over_4096": 0.1763942657634267,
+   "share_over_65535": 1.0173389903092572e-06,
+   "hops_at_which_typical_update_exceeds_4096": 6,
+   "mean_signature_bytes_used": 655.05
+  },
+  "mldsa44": {
+   "paths": 18676174,
+   "share_over_4096": 0.999740150204212,
+   "share_over_65535": 8.856203631429007e-05,
+   "hops_at_which_typical_update_exceeds_4096": 2,
+   "mean_signature_bytes_used": 2420.0
+  },
+  "mldsa65": {
+   "paths": 18676174,
+   "share_over_4096": 0.999740150204212,
+   "share_over_65535": 0.0003936566450922978,
+   "hops_at_which_typical_update_exceeds_4096": 2,
+   "mean_signature_bytes_used": 3309.0
+  }
+ }
+}

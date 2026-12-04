@@ -1,0 +1,59 @@
+{
+  "_status": "DRAFT - NOT UPLOADED. Requires author review and explicit approval before any deposit.",
+  "metadata": {
+    "upload_type": "publication",
+    "title": "Post-Quantum RPKI: Re-signing and Validating a Production-Derived Hierarchy",
+    "creators": [
+      {
+        "name": "Moes, Sam",
+        "affiliation": "Independent researcher",
+        "orcid": "0009-0006-0674-5945"
+      }
+    ],
+    "description": "<p>Technical report on re-signing a frozen snapshot of 176,111 RIPE NCC and APNIC RPKI objects under four experimental signature configurations. A local experimental validator preserves the validated ROA and ASPA payload sets against the original RSA-2048 reference. The report measures object sizes, full RRDP snapshot sizes and experimental BGPsec update sizes, and distinguishes those measurements from Merkle-batching and hybrid size models. Production interoperability has not been demonstrated.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "RPKI",
+      "BGPsec",
+      "post-quantum cryptography",
+      "Falcon-512",
+      "ML-DSA",
+      "FIPS 204",
+      "Merkle batching",
+      "routing security",
+      "RFC 8205",
+      "RFC 6480"
+    ],
+    "related_identifiers": [
+      {
+        "relation": "references",
+        "identifier": "arXiv:2603.06968",
+        "scheme": "arxiv"
+      },
+      {
+        "relation": "references",
+        "identifier": "https://www.ietf.org/archive/id/draft-yoshikawa-sidrops-pqc-rpki-03.txt",
+        "scheme": "url"
+      },
+      {
+        "relation": "references",
+        "identifier": "https://netsec.ethz.ch/publications/papers/2026_hotnets_routing.pdf",
+        "scheme": "url"
+      }
+    ],
+    "version": "1.0",
+    "language": "eng",
+    "notes": "The report does not include third-party raw inputs or experimental key material. Review the manuscript and confirm the licence before publication. Link the reviewed code artifact once it has a permanent URL.",
+    "publication_type": "report"
+  },
+  "files_planned": [
+    "paper/pq-rpki-resign.pdf"
+  ],
+  "excluded": [
+    "Frozen RPKI snapshot and reconstructed trees",
+    "Route Views RIB",
+    "Experimental private keys",
+    "Build intermediates and local logs"
+  ]
+}

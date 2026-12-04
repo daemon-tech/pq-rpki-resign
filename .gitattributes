@@ -1,0 +1,6 @@
+# Byte-exact files and ignored local state
+* -text
+pipeline/keystore/
+pipeline/runs/
+**/__pycache__/
+*.tmp

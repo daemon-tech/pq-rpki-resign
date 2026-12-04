@@ -1,0 +1,15 @@
+{
+  "algorithm": "ecdsa-p256",
+  "tree": "/data/full/ecdsa-p256",
+  "manifests": 34123,
+  "stats": {
+    "entries": 141987,
+    "hash_updated": 141987,
+    "hash_unchanged": 0,
+    "missing_files": 0,
+    "manifests_regenerated": 34123,
+    "manifest_entries_verified_ok": 141987,
+    "manifest_entries_bad": 0
+  },
+  "problems": []
+}

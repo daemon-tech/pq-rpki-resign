@@ -1,0 +1,30 @@
+{
+ "tree": "/data/full/falcon512",
+ "label": "falcon512",
+ "sources": {
+  "ripe": {
+   "files": 124875,
+   "object_bytes": 345241100,
+   "snapshot_xml_bytes": 476908169,
+   "snapshot_gzip6_bytes": 279179169
+  },
+  "apnic": {
+   "files": 9538,
+   "object_bytes": 25676560,
+   "snapshot_xml_bytes": 35440451,
+   "snapshot_gzip6_bytes": 18320379
+  },
+  "apnic-member": {
+   "files": 41698,
+   "object_bytes": 116106774,
+   "snapshot_xml_bytes": 160837190,
+   "snapshot_gzip6_bytes": 92510702
+  }
+ },
+ "total": {
+  "files": 176111,
+  "object_bytes": 487024434,
+  "snapshot_xml_bytes": 673185810,
+  "snapshot_gzip6_bytes": 390010250
+ }
+}

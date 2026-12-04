@@ -1,0 +1,133 @@
+{
+  "mode": "single-threaded sign/verify micro-benchmark",
+  "metadata": {
+    "python": "3.12.3",
+    "cpu_affinity": [
+      7
+    ],
+    "liboqs_python": null,
+    "cryptography": "51.0.0"
+  },
+  "algorithms": {
+    "rsa-2048": {
+      "sign": {
+        "iterations": 1000,
+        "median_us": 431.55,
+        "mean_us": 448.69,
+        "p5_us": 417.2,
+        "p95_us": 511.4,
+        "ops_per_second_from_median": 2317.2
+      },
+      "verify": {
+        "iterations": 1000,
+        "median_us": 19.3,
+        "mean_us": 21.89,
+        "p5_us": 17.6,
+        "p95_us": 28.2,
+        "ops_per_second_from_median": 51813.5
+      },
+      "signature_bytes": {
+        "min": 256,
+        "median": 256.0,
+        "mean": 256.0,
+        "max": 256
+      }
+    },
+    "ecdsa-p256": {
+      "sign": {
+        "iterations": 1000,
+        "median_us": 29.7,
+        "mean_us": 31.49,
+        "p5_us": 29.0,
+        "p95_us": 39.1,
+        "ops_per_second_from_median": 33669.5
+      },
+      "verify": {
+        "iterations": 1000,
+        "median_us": 54.5,
+        "mean_us": 56.43,
+        "p5_us": 53.8,
+        "p95_us": 69.1,
+        "ops_per_second_from_median": 18348.6
+      },
+      "signature_bytes": {
+        "min": 70,
+        "median": 70.0,
+        "mean": 70.0,
+        "max": 70
+      }
+    },
+    "falcon512": {
+      "sign": {
+        "iterations": 1000,
+        "median_us": 187.9,
+        "mean_us": 193.24,
+        "p5_us": 184.8,
+        "p95_us": 214.8,
+        "ops_per_second_from_median": 5322.0
+      },
+      "verify": {
+        "iterations": 1000,
+        "median_us": 39.9,
+        "mean_us": 41.89,
+        "p5_us": 39.5,
+        "p95_us": 50.8,
+        "ops_per_second_from_median": 25062.7
+      },
+      "signature_bytes": {
+        "min": 649,
+        "median": 655.0,
+        "mean": 654.99,
+        "max": 664
+      }
+    },
+    "mldsa44": {
+      "sign": {
+        "iterations": 1000,
+        "median_us": 56.35,
+        "mean_us": 68.18,
+        "p5_us": 34.2,
+        "p95_us": 141.0,
+        "ops_per_second_from_median": 17746.2
+      },
+      "verify": {
+        "iterations": 1000,
+        "median_us": 24.3,
+        "mean_us": 25.38,
+        "p5_us": 24.0,
+        "p95_us": 30.6,
+        "ops_per_second_from_median": 41152.3
+      },
+      "signature_bytes": {
+        "min": 2420,
+        "median": 2420.0,
+        "mean": 2420.0,
+        "max": 2420
+      }
+    },
+    "mldsa65": {
+      "sign": {
+        "iterations": 1000,
+        "median_us": 86.6,
+        "mean_us": 104.65,
+        "p5_us": 49.2,
+        "p95_us": 223.4,
+        "ops_per_second_from_median": 11547.3
+      },
+      "verify": {
+        "iterations": 1000,
+        "median_us": 37.1,
+        "mean_us": 38.61,
+        "p5_us": 36.9,
+        "p95_us": 43.2,
+        "ops_per_second_from_median": 26954.2
+      },
+      "signature_bytes": {
+        "min": 3309,
+        "median": 3309.0,
+        "mean": 3309.0,
+        "max": 3309
+      }
+    }
+  }
+}

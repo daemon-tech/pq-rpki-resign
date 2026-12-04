@@ -1,0 +1,5 @@
+original-copy files=176111 bytes=287037145 sha256-of-sorted-file-hashes=ba1ed621f5df21022c0f0762ab98163acee8223d409f71bf82ccd55e58e25865
+ecdsa-p256 files=176111 bytes=203513101 sha256-of-sorted-file-hashes=0615e64e2a0f2af5bb46bfc7700239645dcf510acaec9d2ee89c8d0344317626
+falcon512 files=176111 bytes=487024434 sha256-of-sorted-file-hashes=d4556ba6ee4400d59bab325f6d4d7030fcfcdf2b6989bcad6653f70fdc7580e0
+mldsa44 files=176111 bytes=1052133304 sha256-of-sorted-file-hashes=4d9d863d3d29c5b87cf0674e8f45dd07a550e4a81719d772676d0387f081c23d
+mldsa65 files=176111 bytes=1396447081 sha256-of-sorted-file-hashes=383e6e832dbdf91cebbb7d695b4a1a650ff006d08a7785320830bbb6b568d56a

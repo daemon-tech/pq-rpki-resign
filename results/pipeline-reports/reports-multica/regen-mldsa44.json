@@ -1,0 +1,16 @@
+{
+  "algorithm": "mldsa44",
+  "tree": "/data/full/mldsa44",
+  "manifests": 428,
+  "stats": {
+    "entries": 33711,
+    "hash_updated": 33711,
+    "hash_unchanged": 0,
+    "missing_files": 0,
+    "ca_identity_per_key": 422,
+    "manifests_regenerated": 428,
+    "manifest_entries_verified_ok": 33711,
+    "manifest_entries_bad": 0
+  },
+  "problems": []
+}

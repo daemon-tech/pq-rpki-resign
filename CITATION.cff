@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+authors:
+  - family-names: "Moes"
+    given-names: "Sam"
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0006-0674-5945"
+title: "Post-Quantum RPKI: Re-signing and Validating a Production-Derived Hierarchy"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT

@@ -1,0 +1,30 @@
+{
+ "tree": "/data/full/original-copy",
+ "label": "original-rsa",
+ "sources": {
+  "ripe": {
+   "files": 124875,
+   "object_bytes": 202443957,
+   "snapshot_xml_bytes": 286466777,
+   "snapshot_gzip6_bytes": 126667634
+  },
+  "apnic": {
+   "files": 9538,
+   "object_bytes": 16034357,
+   "snapshot_xml_bytes": 22581575,
+   "snapshot_gzip6_bytes": 8101166
+  },
+  "apnic-member": {
+   "files": 41698,
+   "object_bytes": 68558831,
+   "snapshot_xml_bytes": 97431634,
+   "snapshot_gzip6_bytes": 41290943
+  }
+ },
+ "total": {
+  "files": 176111,
+  "object_bytes": 287037145,
+  "snapshot_xml_bytes": 406479986,
+  "snapshot_gzip6_bytes": 176059743
+ }
+}

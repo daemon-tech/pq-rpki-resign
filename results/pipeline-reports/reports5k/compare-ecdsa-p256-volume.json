@@ -1,0 +1,192 @@
+{
+  "identical_paths": true,
+  "identical_expected_paths": true,
+  "missing_paths_sequential": 0,
+  "missing_paths_parallel": 0,
+  "paths_sequential": 5000,
+  "paths_parallel": 5000,
+  "total_bytes_sequential": 5612214,
+  "total_bytes_parallel": 5612214,
+  "identical_total_bytes": true,
+  "per_type_identical": true,
+  "per_object_type": {
+    ".asa": {
+      "count_sequential": 96,
+      "count_parallel": 96,
+      "bytes_sequential": 117426,
+      "bytes_parallel": 117426
+    },
+    ".cer": {
+      "count_sequential": 941,
+      "count_parallel": 941,
+      "bytes_sequential": 1028606,
+      "bytes_parallel": 1028606
+    },
+    ".crl": {
+      "count_sequential": 1003,
+      "count_parallel": 1003,
+      "bytes_sequential": 463996,
+      "bytes_parallel": 463996
+    },
+    ".mft": {
+      "count_sequential": 944,
+      "count_parallel": 944,
+      "bytes_sequential": 1397597,
+      "bytes_parallel": 1397597
+    },
+    ".roa": {
+      "count_sequential": 2016,
+      "count_parallel": 2016,
+      "bytes_sequential": 2604589,
+      "bytes_parallel": 2604589
+    }
+  },
+  "paired_objects": 5000,
+  "paired_objects_with_size_differences": 0,
+  "paired_size_delta_sum_bytes": 0,
+  "paired_objects_with_size_difference": 0,
+  "size_difference_histogram_bytes_parallel_minus_sequential": {},
+  "total_delta_parallel_minus_sequential": 0,
+  "size_histogram_sum_bytes": 0,
+  "total_delta_explained_by_paired_size_variability": true,
+  "total_delta_explanation": "no total-byte difference",
+  "algorithm": "ecdsa-p256",
+  "workers_sequential": 1,
+  "workers_parallel": 8,
+  "fixed_subset_files": 5000,
+  "chunk_size": 64,
+  "wall_clock_seconds_sequential": 34.97818956899937,
+  "wall_clock_seconds_parallel": 7.962227407999308,
+  "speedup_sequential_over_parallel": 4.393015644574317,
+  "subset_paths_sha256": "8e8956f40b73741560eee6a19ad527aa6f8c0ffde4097904146fd0fb3281b09b",
+  "key_generation_modes": {},
+  "verify_pass_count_sequential": 11112,
+  "verify_pass_count_parallel": 11112,
+  "verify_check_count_sequential": 11112,
+  "verify_check_count_parallel": 11112,
+  "verify_by_object_type_sequential": {
+    "roa": {
+      "passes": 6048,
+      "checks": 6048
+    },
+    "crl": {
+      "passes": 1003,
+      "checks": 1003
+    },
+    "manifest": {
+      "passes": 2832,
+      "checks": 2832
+    },
+    "certificate": {
+      "passes": 1229,
+      "checks": 1229
+    }
+  },
+  "verify_by_object_type_parallel": {
+    "roa": {
+      "passes": 6048,
+      "checks": 6048
+    },
+    "crl": {
+      "passes": 1003,
+      "checks": 1003
+    },
+    "manifest": {
+      "passes": 2832,
+      "checks": 2832
+    },
+    "certificate": {
+      "passes": 1229,
+      "checks": 1229
+    }
+  },
+  "identical_verify_pass_counts": true,
+  "failed_objects_sequential": [],
+  "failed_objects_parallel": [],
+  "stripped_comparison": {
+    "stripped_identical_objects": 5000,
+    "stripped_differing_objects": 0,
+    "stripped_differing_examples": [],
+    "non_signature_fields_identical": true,
+    "total_bytes_sequential": 5612214,
+    "total_bytes_parallel": 5612214,
+    "total_byte_difference_parallel_minus_sequential": 0,
+    "signature_bytes_sequential": 572024,
+    "signature_bytes_parallel": 572024,
+    "signature_byte_difference_parallel_minus_sequential": 0,
+    "total_byte_difference_explained_by_signature_lengths": true,
+    "signature_length_distribution": {
+      "parallel:.asa": {
+        "n": 192,
+        "min": 70,
+        "median": 71.0,
+        "mean": 70.96,
+        "max": 72
+      },
+      "parallel:.cer": {
+        "n": 941,
+        "min": 69,
+        "median": 71,
+        "mean": 71.01,
+        "max": 72
+      },
+      "parallel:.crl": {
+        "n": 1003,
+        "min": 69,
+        "median": 71,
+        "mean": 71.03,
+        "max": 72
+      },
+      "parallel:.mft": {
+        "n": 1888,
+        "min": 69,
+        "median": 71.0,
+        "mean": 71.02,
+        "max": 72
+      },
+      "parallel:.roa": {
+        "n": 4032,
+        "min": 69,
+        "median": 71.0,
+        "mean": 71.0,
+        "max": 72
+      },
+      "sequential:.asa": {
+        "n": 192,
+        "min": 70,
+        "median": 71.0,
+        "mean": 70.96,
+        "max": 72
+      },
+      "sequential:.cer": {
+        "n": 941,
+        "min": 69,
+        "median": 71,
+        "mean": 71.01,
+        "max": 72
+      },
+      "sequential:.crl": {
+        "n": 1003,
+        "min": 69,
+        "median": 71,
+        "mean": 71.03,
+        "max": 72
+      },
+      "sequential:.mft": {
+        "n": 1888,
+        "min": 69,
+        "median": 71.0,
+        "mean": 71.02,
+        "max": 72
+      },
+      "sequential:.roa": {
+        "n": 4032,
+        "min": 69,
+        "median": 71.0,
+        "mean": 71.0,
+        "max": 72
+      }
+    }
+  },
+  "comparison_passed": true
+}

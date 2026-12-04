@@ -1,0 +1,20 @@
+Processing time 0 seconds (0 seconds user, 0 seconds system)
+Skiplist entries: 0
+CCR manifest state hash: 5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=
+CCR ROA payloads hash: 5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=
+CCR ASPA payloads hash: 5PYNCqbX89O2pklLHIYbmfZJxvnsUauvIBsg8pcyfJU=
+Route Origin Authorizations: 0 (0 failed parse, 0 invalid)
+AS Provider Attestations: 0 (0 failed parse, 0 invalid)
+BGPsec Router Certificates: 0
+Certificates: 2 (2 invalid, 0 non-functional, 0 sync deferred)
+Trust Anchor Locators: 2 (0 invalid)
+Manifests: 0 (0 failed parse, 0 seqnum gaps)
+Certificate revocation lists: 0
+Trust Anchor Keys: 0
+Repositories: 2
+New files moved into validated cache: 0
+Cleanup: removed 0 files, 5 directories
+Repository cleanup: kept 0 and removed 2 superfluous files
+VRP Entries: 0 (0 unique)
+VAP Entries: 0 (0 unique, 0 overflowed)
+VSP Entries: 0 (0 unique)

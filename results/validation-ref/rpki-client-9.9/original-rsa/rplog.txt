@@ -1,0 +1,20 @@
+Processing time 321 seconds (75 seconds user, 56 seconds system)
+Skiplist entries: 0
+CCR manifest state hash: QTbW8Okex+ainUXkM7LKidcS4cKCS/aMey732o5d6Fo=
+CCR ROA payloads hash: trwAwAED/2G7pm9LQKWVqn8LRmM9mhtDV/71/aYsDFM=
+CCR ASPA payloads hash: h42N7LLRMhpuEZ/Z7aH8xR9EsTDkU676CZhRunoEX5w=
+Route Origin Authorizations: 71760 (0 failed parse, 0 invalid)
+AS Provider Attestations: 3092 (0 failed parse, 0 invalid)
+BGPsec Router Certificates: 3
+Certificates: 33011 (0 invalid, 390 non-functional, 0 sync deferred)
+Trust Anchor Locators: 2 (0 invalid)
+Manifests: 33011 (390 failed parse, 0 seqnum gaps)
+Certificate revocation lists: 32621
+Trust Anchor Keys: 0
+Repositories: 62
+New files moved into validated cache: 173106
+Cleanup: removed 0 files, 66695 directories
+Repository cleanup: kept 0 and removed 3005 superfluous files
+VRP Entries: 505889 (505889 unique)
+VAP Entries: 3092 (3092 unique, 0 overflowed)
+VSP Entries: 0 (0 unique)

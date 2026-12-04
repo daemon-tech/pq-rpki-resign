@@ -1,0 +1,69 @@
+{
+  "root": "/work/data/original",
+  "files_on_disk_total": 176111,
+  "newest_file_mtime_epoch": 1796345708.0,
+  "newest_file_mtime_utc": "2026-12-04T00:55:08Z",
+  "oldest_file_mtime_utc": "2020-10-05T05:13:19Z",
+  "archives_seen": [],
+  "ext_counts": {
+    ".cer": 33013,
+    ".crl": 34123,
+    ".mft": 34123,
+    ".roa": 71760,
+    ".asa": 3092
+  },
+  "ext_counts_by_source": {
+    "apnic": {
+      ".cer": 9524,
+      ".crl": 7,
+      ".mft": 7
+    },
+    "apnic-member": {
+      ".roa": 19088,
+      ".crl": 10923,
+      ".mft": 10923,
+      ".asa": 764
+    },
+    "ripe": {
+      ".cer": 23489,
+      ".crl": 23193,
+      ".mft": 23193,
+      ".asa": 2328,
+      ".roa": 52672
+    }
+  },
+  "size_bytes_by_ext": {
+    ".cer": 49421235,
+    ".crl": 22192875,
+    ".mft": 74077006,
+    ".roa": 135742178,
+    ".asa": 5603851
+  },
+  "size_bytes_by_ext_source": {
+    "apnic": {
+      ".cer": 15317923,
+      ".crl": 36177,
+      ".mft": 680257
+    },
+    "apnic-member": {
+      ".roa": 37320823,
+      ".crl": 6654507,
+      ".mft": 23166835,
+      ".asa": 1416666
+    },
+    "ripe": {
+      ".cer": 34103312,
+      ".crl": 15502191,
+      ".mft": 50229914,
+      ".asa": 4187185,
+      ".roa": 98421355
+    }
+  },
+  "kind_counts": {
+    "certificate": 33013,
+    "crl": 34123,
+    "cms": 108975
+  },
+  "parse_errors": [],
+  "census_elapsed_sec": 1542.7
+}

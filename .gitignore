@@ -1,0 +1,14 @@
+pipeline/keystore/
+pipeline/runs/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+*.stale-*
+
+# LaTeX intermediates in the paper build directory
+paper/build/*.aux
+paper/build/*.log
+paper/build/*.out
+paper/build/pq-rpki-resign.tex
+paper/build/pq-rpki-resign.pdf

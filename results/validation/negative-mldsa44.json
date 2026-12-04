@@ -1,0 +1,115 @@
+{
+ "algorithm": "mldsa44",
+ "tree": "/data/negtest/mldsa44",
+ "validation_time": "2026-12-04T03:00:00Z",
+ "baseline": {
+  "vrps": 347694,
+  "aspas": 2328,
+  "stats": {
+   "ta_ok": 1,
+   "manifest_entries_missing_files": 0,
+   "manifests_valid": 23193,
+   "crls_valid": 23193,
+   "ca_certs_valid": 23486,
+   "roas_valid": 52672,
+   "aspas_valid": 2328,
+   "reject:manifest_missing": 294,
+   "bgpsec_router_certs_skipped": 3
+  }
+ },
+ "cases": [
+  {
+   "case": "corrupted_cms_signature",
+   "target": "ripe/DEFAULT/00/003f70-0a88-4fab-b374-af6be905799d/1/M-O71STwS8Kp5niFGIFQhYvdlWo.roa",
+   "expected_reason": "cms_signature_invalid",
+   "rejection_reasons_for_target": [
+    "cms_signature_invalid"
+   ],
+   "rejected_as_expected": true,
+   "vrps_before": 347694,
+   "vrps_after": 347693,
+   "vrps_lost": 1,
+   "vrps_gained": 0
+  },
+  {
+   "case": "tampered_object_manifest_hash_mismatch",
+   "target": "ripe/DEFAULT/00/011b5d-652e-452a-96c9-d8ec2cbcad26/1/V3wM1aTP2D1JHWJ9iw_MtnDoFTQ.mft",
+   "expected_reason": "manifest_hash_mismatch",
+   "rejection_reasons_for_target": [
+    "manifest_hash_mismatch"
+   ],
+   "rejected_as_expected": true,
+   "vrps_before": 347694,
+   "vrps_after": 347667,
+   "vrps_lost": 27,
+   "vrps_gained": 0
+  },
+  {
+   "case": "revoked_ee_certificate",
+   "target": "ripe/DEFAULT/00/04c239-8869-46e2-95b7-93b392525175/1/lrT-dpG3LRk20hmeOuSNfVtTTUU.roa",
+   "expected_reason": "ee_cert_revoked",
+   "rejection_reasons_for_target": [
+    "ee_cert_revoked"
+   ],
+   "rejected_as_expected": true,
+   "vrps_before": 347694,
+   "vrps_after": 347693,
+   "vrps_lost": 1,
+   "vrps_gained": 0
+  },
+  {
+   "case": "expired_ee_certificate",
+   "target": "ripe/DEFAULT/00/058aa5-6494-4595-819b-f08d71c4f3db/1/a0kN2gfK01wMuqhoW-MZjPAbstc.roa",
+   "expected_reason": "ee_cert_expired_or_not_yet_valid",
+   "rejection_reasons_for_target": [
+    "ee_cert_expired_or_not_yet_valid"
+   ],
+   "rejected_as_expected": true,
+   "vrps_before": 347694,
+   "vrps_after": 347693,
+   "vrps_lost": 1,
+   "vrps_gained": 0
+  },
+  {
+   "case": "roa_prefix_outside_ee_resources",
+   "target": "ripe/DEFAULT/00/0bf5e9-d910-4037-8d37-5d39d5018f78/1/VcEtsXIPHm1jkZPVI07XMBn1NJ0.roa",
+   "expected_reason": "roa_prefixes_not_in_ee_resources",
+   "rejection_reasons_for_target": [
+    "roa_prefixes_not_in_ee_resources"
+   ],
+   "rejected_as_expected": true,
+   "vrps_before": 347694,
+   "vrps_after": 347654,
+   "vrps_lost": 40,
+   "vrps_gained": 0
+  },
+  {
+   "case": "child_ca_resources_exceed_issuer",
+   "target": "ripe/DEFAULT/0-2n3wX226CeOefUvex7rg7_urA.cer",
+   "expected_reason": "cert_resources_not_contained_in_issuer",
+   "rejection_reasons_for_target": [
+    "cert_resources_not_contained_in_issuer"
+   ],
+   "rejected_as_expected": true,
+   "vrps_before": 347694,
+   "vrps_after": 347670,
+   "vrps_lost": 24,
+   "vrps_gained": 0
+  },
+  {
+   "case": "ee_cert_signed_by_wrong_key",
+   "target": "ripe/DEFAULT/00/101126-1d32-42a6-87fe-9223846ff30b/1/_bF1xY0tz7JbEXvFbfl2J9z_aGE.roa",
+   "expected_reason": "ee_cert_signature_invalid",
+   "rejection_reasons_for_target": [
+    "ee_cert_signature_invalid"
+   ],
+   "rejected_as_expected": true,
+   "vrps_before": 347694,
+   "vrps_after": 347690,
+   "vrps_lost": 4,
+   "vrps_gained": 0
+  }
+ ],
+ "restored_matches_baseline": true,
+ "all_rejected_as_expected": true
+}

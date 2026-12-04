@@ -1,0 +1,8 @@
+{
+  "files": 176111,
+  "output": "/data/full/ecdsa-p256",
+  "algorithm": "ecdsa-p256",
+  "failed_objects": [
+    "apnic/apnic-rpki-root-iana-origin.cer: ValueError: certificate has no Authority Key Identifier extension"
+  ]
+}

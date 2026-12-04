@@ -1,0 +1,20 @@
+liboqs-python faulthandler is disabled
+{
+ "vrp_count": 505889,
+ "aspa_count": 3092,
+ "seconds": 224.55,
+ "files_in_tree": 176111,
+ "peak_rss_mb": 645.6,
+ "cpu_seconds": 224.49,
+ "stats": {
+  "ta_ok": 2,
+  "manifest_entries_missing_files": 0,
+  "manifests_valid": 32621,
+  "crls_valid": 32621,
+  "ca_certs_valid": 33009,
+  "roas_valid": 71760,
+  "reject:manifest_missing": 390,
+  "aspas_valid": 3092,
+  "bgpsec_router_certs_skipped": 3
+ }
+}

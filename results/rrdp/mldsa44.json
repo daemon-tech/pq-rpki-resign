@@ -1,0 +1,30 @@
+{
+ "tree": "/data/full/mldsa44",
+ "label": "mldsa44",
+ "sources": {
+  "ripe": {
+   "files": 124875,
+   "object_bytes": 747992748,
+   "snapshot_xml_bytes": 1013924541,
+   "snapshot_gzip6_bytes": 689255315
+  },
+  "apnic": {
+   "files": 9538,
+   "object_bytes": 46621053,
+   "snapshot_xml_bytes": 63369187,
+   "snapshot_gzip6_bytes": 39396937
+  },
+  "apnic-member": {
+   "files": 41698,
+   "object_bytes": 257519503,
+   "snapshot_xml_bytes": 349398810,
+   "snapshot_gzip6_bytes": 237482156
+  }
+ },
+ "total": {
+  "files": 176111,
+  "object_bytes": 1052133304,
+  "snapshot_xml_bytes": 1426692538,
+  "snapshot_gzip6_bytes": 966134408
+ }
+}

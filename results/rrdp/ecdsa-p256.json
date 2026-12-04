@@ -1,0 +1,30 @@
+{
+ "tree": "/data/full/ecdsa-p256",
+ "label": "ecdsa-p256",
+ "sources": {
+  "ripe": {
+   "files": 124875,
+   "object_bytes": 142844801,
+   "snapshot_xml_bytes": 207049097,
+   "snapshot_gzip6_bytes": 67682545
+  },
+  "apnic": {
+   "files": 9538,
+   "object_bytes": 12257361,
+   "snapshot_xml_bytes": 17547667,
+   "snapshot_gzip6_bytes": 4432326
+  },
+  "apnic-member": {
+   "files": 41698,
+   "object_bytes": 48410939,
+   "snapshot_xml_bytes": 70577994,
+   "snapshot_gzip6_bytes": 21087437
+  }
+ },
+ "total": {
+  "files": 176111,
+  "object_bytes": 203513101,
+  "snapshot_xml_bytes": 295174758,
+  "snapshot_gzip6_bytes": 93202308
+ }
+}
