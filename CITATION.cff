@@ -10,3 +10,14 @@ version: 1.0.0
 date-released: 2026-12-04
 license: MIT
 repository-code: "https://github.com/daemon-tech/pq-rpki-resign"
+preferred-citation:
+  type: report
+  title: "Post-Quantum RPKI: Re-signing and Validating a Production-Derived Hierarchy"
+  authors:
+    - family-names: "Moes"
+      given-names: "Sam"
+      orcid: "https://orcid.org/0009-0006-0674-5945"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.24843475"
+  url: "https://doi.org/10.5281/zenodo.24843475"

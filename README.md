@@ -4,6 +4,8 @@ Post-quantum re-signing of a reconstructed experimental hierarchy derived from p
 
 **[Read the technical report (PDF)](paper/pq-rpki-resign.pdf)**
 
+**Published report:** [Zenodo DOI 10.5281/zenodo.24843475](https://doi.org/10.5281/zenodo.24843475)
+
 ## What this is
 
 This repository contains the code and results of a 2026 measurement study. A production rsync snapshot of the RIPE NCC and APNIC RPKI repositories (176,111 objects, taken 2026-12-04) is re-signed object by object under four signature configurations: ECDSA P-256, Falcon-512, ML-DSA-44 and ML-DSA-65. Each re-signed tree is a reconstructed experimental hierarchy derived from production RPKI data, anchored by experimental trust anchors.
